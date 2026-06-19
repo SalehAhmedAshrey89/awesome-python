@@ -301,7 +301,7 @@ _Libraries and tools for templating and lexing._
 
 _Tools for managing, compressing and minifying website assets._
 
-- [django-compressor](https://github.com/django-compressor/django-compressor) - Compresses linked and inline JavaScript or CSS into a single cached file.
+- [django-compressor](https://github.com/django-compressor/django-compressor) - Compresses linked and inline  or CSS into a single cached file.
 - [django-storages](https://github.com/jschneier/django-storages) - A collection of custom storage back ends for Django.
 
 ## Authentication
@@ -309,7 +309,7 @@ _Tools for managing, compressing and minifying website assets._
 _Libraries for implementing authentication schemes._
 
 - OAuth
-  - [authlib](https://github.com/authlib/authlib) - JavaScript Object Signing and Encryption draft implementation.
+  - [authlib](https://github.com/authlib/authlib) -  Object Signing and Encryption draft implementation.
   - [django-allauth](https://github.com/pennersr/django-allauth) - Authentication app for Django that "just works."
   - [django-oauth-toolkit](https://github.com/django-oauth/django-oauth-toolkit) - OAuth 2 goodies for Django.
   - [oauthlib](https://github.com/oauthlib/oauthlib) - A generic and thorough implementation of the OAuth request-signing logic.
